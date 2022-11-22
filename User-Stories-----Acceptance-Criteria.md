@@ -101,10 +101,13 @@
 # Trash
 
 ## Add items to the trash bin
+  * As a logged-in user I can delete items elsewhere and they are added to the trash bin
 ## View items in the trash bin
+  * As a logged-in user I can view items deleted to make a final decision regarding the items state
 ## Remove items from the trash bin
+  * As a logged-in user I would like be able to delete items from the trash bin or put back in my notes, notebook, or task list
 
 ### Acceptance Criteria
    * When items are deleted they are relocated here where they can be recovered or permanently deleted
    * A preview list of items deleted can be viewed under this tab on the nav bar
-   * Clicking the deleted items title takes you into that item to view its content and decide whether to delete permanently or recover
+   * Clicking the deleted items title takes you to that item to view its content and decide whether to delete permanently or recover
