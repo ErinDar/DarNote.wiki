@@ -48,31 +48,63 @@
 ### Acceptance Criteria
    * When a notebook is deleted it is relocated to the trash bin where it can be recovered or permanently deleted
    * A preview list of notebooks created should visible on the dashboard page
-   * Clicking notebook name takes you into that notebook to view its pages
+   * Clicking the notebook title takes you into that notebook to view its pages
 
 # Notes
 
 ## Create Notes
+   * As a logged-in user I would like to be able to create notes and add them to notebooks
 ## View Notes
+   * As a logged-in user I would like to be able to view my notes in a central area
 ## Edit Notes
+   * As a logged-in user I would like to be able to update my notes
 ## Delete Notes
+   * As a logged-in user I would like to be able to delete my notes
 
-# Task
+### Acceptance Criteria
+   * When a note is deleted it is relocated to the trash bin where it can be recovered or permanently deleted
+   * A preview list of notes created should visible on the dashboard page
+   * Clicking the note title takes you to that note to view and edit it
 
-## Create Task
-## View Task
-## Edit Task
-## Delete Task
+# Task List
+
+## Create Task List
+   * As a logged-in user I would like to be able to create a task with deadlines and add them to notebooks
+## View Task List
+  * As a logged-in user I would like to be able to view my task list in a central area
+## Edit Task List
+  * As a logged-in user I would like to be able to edit my task list and mark a task as completed
+## Delete Task List
+  * As a logged-in user I would like to be able to delete my task list and individual task
+
+### Acceptance Criteria
+   * When a task list is deleted it is relocated to the trash bin where it can be recovered or permanently deleted
+   * A preview list of the task list created should visible on the dashboard page
+   * Clicking the task list title takes you into that list to view and edit it
 
 # Tags
 
 ## Create Tags
+   * As a logged-in user I would like to be able to create tags for organizing
 ## View Tags
+   * As a logged-in user I would like to be able to view my tags in a central area
 ## Edit Tags
+   * As a logged-in user I would like to be able to edit my tag names
 ## Delete Tags
+   * As a logged-in user I would like to be able to delete my tags
+
+### Acceptance Criteria
+   * When a tag is deleted a notification pops up to verify the deletion of the tag
+   * A preview list of tags created and items associated with that tag should be visible on the dashboard page
+   * Clicking the tag name takes you to see all the items associated with that tag name
 
 # Trash
 
-## Add items to trash bin
-## View items in trash bin
-## Remove items from trash bin
+## Add items to the trash bin
+## View items in the trash bin
+## Remove items from the trash bin
+
+### Acceptance Criteria
+   * When items are deleted they are relocated here where they can be recovered or permanently deleted
+   * A preview list of items deleted can be viewed under this tab on the nav bar
+   * Clicking the deleted items title takes you into that item to view its content and decide whether to delete permanently or recover
