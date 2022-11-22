@@ -30,6 +30,8 @@ DarNote is a web app in development based on Evernote where users can create not
    * A logged-in user can view notebooks based on the tag associated with it
    * A logged-in user can change the name of a tag after the creation
 
+# Bonus Features
+
 5. Search
    * A logged-in user will be able to search for notes, task lists, and tags
 
