@@ -1,0 +1,25 @@
+# Users
+
+## SignUp
+   * As an unregistered user I would like to be able to create an account on the website via a signup form
+   * When on the signup form:
+     * I would like to be able to enter a full name (first and last name) as my username
+     * I would like to be able to enter an email
+     * I would like to be able to enter a password
+     * I would like for the site to automatically log me in once sign up is complete
+   * When entering invalid data on the signup form:
+     * I would like to be informed when I am entering invalid information so I can correct it before completing the signup process
+
+### Acceptance Criteria
+   * Upon successful creation of an account, the user will be redirected to their new dashboard
+   * When entering invalid data error messages will be displayed near the field with invalid data
+   * Error messages disappear as valid data is being inputted 
+
+## LogIn
+   * As a registered user I would like to be able to log in to my account via a login form
+   * When on the login form:
+     * I would like to be able to enter my email and password
+     * I would like to be logged in and redirected to my user dashboard
+   * When entering invalid data on the login form:
+     * 
+
