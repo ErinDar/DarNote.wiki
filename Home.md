@@ -2,7 +2,9 @@ Welcome to the DarNote wiki!
 
 DarNote is a web app in development based on Evernote where users can create notebooks for classes, take quick notes to review later, and or create task lists to keep up with daily duties. 
 
-# Feature List
+# Features List
+
+### MVP Features
 
 1. Notebooks
    * A logged-in user will be able to create a notebook to store pages of notes and a task list
@@ -30,7 +32,7 @@ DarNote is a web app in development based on Evernote where users can create not
    * A logged-in user can view notebooks based on the tag associated with it
    * A logged-in user can change the name of a tag after the creation
 
-# Bonus Features
+### Bonus Features
 
 5. Search
    * A logged-in user will be able to search for notes, task lists, and tags
