@@ -34,4 +34,30 @@
 ### Acceptance Criteria
    * When logged in on viewing the dashboard a log-out button will be accessible to log out the user and redirect to the splash page
 
+# Notebook
 
+## Create Notebook
+## View Notebook
+## Edit Notebook
+## Delete Notebook
+
+# Notes
+
+## Create Notes
+## View Notes
+## Edit Notes
+## Delete Notes
+
+# Task
+
+## Create Task
+## View Task
+## Edit Task
+## Delete Task
+
+# Tags
+
+## Create Tags
+## View Tags
+## Edit Tags
+## Delete Tags
