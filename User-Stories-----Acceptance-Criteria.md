@@ -21,5 +21,17 @@
      * I would like to be able to enter my email and password
      * I would like to be logged in and redirected to my user dashboard
    * When entering invalid data on the login form:
-     * 
+     * I would like to be informed when I am entering incorrect information so I can correct it before completing the login process
+
+### Acceptance Criteria
+   * Upon successful login the user will be redirected to their dashboard
+   * When entering invalid data error messages will be displayed near the field with invalid data
+   * Error messages disappear as valid data is being inputted
+
+## Logout
+   * As a logged-in user I would like to be able to log out of my account via an easily accessible button
+
+### Acceptance Criteria
+   * When logged in on viewing the dashboard a log-out button will be accessible to log out the user and redirect to the splash page
+
 
