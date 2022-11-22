@@ -4,6 +4,13 @@ DarNote is a web app in development based on Evernote where users can create not
 
 # Features List
 
+1. Users 
+   * A user can create an account, log in to their accounts, log out of accounts
+   * A user can create an account and log in from the splash page
+   * A user will be assigned a dashboard on account creation and redirected to their dashboard on login
+   * A user will be redirected to the splash page when they log out
+   * A user cannot access anything beyond the splash page without being logged in
+
 ### MVP Features
 
 1. Notebooks
@@ -34,9 +41,9 @@ DarNote is a web app in development based on Evernote where users can create not
 
 ### Bonus Features
 
-5. Search
+1. Search
    * A logged-in user will be able to search for notes, task lists, and tags
 
-6. Trash
+2. Trash
    * A logged-in user will be able to delete notebooks, notes, task lists, and tags. All items will collect here
    * A logged-in user will be able to restore items or permanently delete items
