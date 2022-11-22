@@ -37,9 +37,18 @@
 # Notebook
 
 ## Create Notebook
+   * As a logged-in user I would like to be able to create notebooks and give them titles
 ## View Notebook
+   * As a logged-in user I would like to have a central area to view all of my notebooks and access each one
 ## Edit Notebook
+   * As a logged-in user I would like to edit the title of my notebooks and the contents of them (rearrange the notes inside or remove notes)
 ## Delete Notebook
+   * As a logged-in user I would like to be able to delete a notebook but have it stored somewhere else in case I want to bring it back
+
+### Acceptance Criteria
+   * When a notebook is deleted it is relocated to the trash bin where it can be recovered or permanently deleted
+   * A preview list of notebooks created should visible on the dashboard page
+   * Clicking notebook name takes you into that notebook to view its pages
 
 # Notes
 
@@ -61,3 +70,9 @@
 ## View Tags
 ## Edit Tags
 ## Delete Tags
+
+# Trash
+
+## Add items to trash bin
+## View items in trash bin
+## Remove items from trash bin
