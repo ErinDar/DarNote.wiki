@@ -4,9 +4,9 @@ DarNote is a web app in development based on Evernote where users can create not
 
 # Table of Contents
 
-[Features List](https://github.com/ErinDar/DarNote/wiki/Features-List)
-[Database Schema](https://github.com/ErinDar/DarNote/wiki/Database-Schema)
-[Backend Routes](https://github.com/ErinDar/DarNote/wiki/Backend-Routes)
-[Frontend Routes](https://github.com/ErinDar/DarNote/wiki/Frontend-Routes)
-[User Stories](https://github.com/ErinDar/DarNote/wiki/User-Stories-&-Acceptance-Criteria)
-[Wireframes](https://github.com/ErinDar/DarNote/wiki/Wireframes)
+* [Features List](https://github.com/ErinDar/DarNote/wiki/Features-List)
+* [Database Schema](https://github.com/ErinDar/DarNote/wiki/Database-Schema)
+* [Backend Routes](https://github.com/ErinDar/DarNote/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/ErinDar/DarNote/wiki/Frontend-Routes)
+* [User Stories](https://github.com/ErinDar/DarNote/wiki/User-Stories-&-Acceptance-Criteria)
+* [Wireframes](https://github.com/ErinDar/DarNote/wiki/Wireframes)
